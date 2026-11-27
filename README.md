@@ -4,7 +4,7 @@
 ---
 [English version][README_en]
 
-Argenmap es un visor de mapas desarrollado por el [Instituto Geográfico Nacional][] de licencia libre que permite mostrar mapas base, capas superpuestas, consultar y crear datos.
+CoNaPEAmap es un visor de mapas desarrollado por la Comisión Nacional Permanente de Estudiantes de Agrimensura con el fin de mostrar las Facultades donde se dicta la carrera.
 
 Está basado en [Leaflet][] y para funcionar sólo requiere ser publicado con un servidor web. A partir de un archivo de configuración en formato JSON genera un panel lateral con todas las capas publicadas.
 
